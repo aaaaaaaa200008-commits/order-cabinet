@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Заявка № 853933 | Кабинет покупателя</title>
+  <meta name="description" content="Учебный прототип: статус заявки, подобранные товары и счёт.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#17343d">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="src/fonts.css">
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к заявке</a>
+
+  <div class="demo">
+    <div class="wrap demo__row">
+      <label for="scenario">Демонстрация. Показать этап:</label>
+      <select id="scenario"></select>
+      <button id="next-scenario" type="button">Следующий этап</button>
+    </div>
+  </div>
+
+  <header class="wrap top">
+    <span class="top__seller">ООО Учебный поставщик</span>
+    <span>Кабинет покупателя</span>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <p class="loading">Загружаем заявку…</p>
+    <noscript><p>Чтобы увидеть заявку, включите JavaScript.</p></noscript>
+  </main>
+
+  <footer class="wrap foot">Учебный прототип. Реквизиты вымышленные, счёт не предназначен для оплаты.</footer>
+
+  <p id="announcer" class="sr-only" role="status"></p>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
